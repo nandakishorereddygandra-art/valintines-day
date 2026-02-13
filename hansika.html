@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HANSIKA</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height:100vh; 
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    background: linear-gradient(-45deg, #ff6b6b, #6a89cc, #38ada9, #f8c291);
+    background-size: 400% 400%;
+    animation: gradientBG 8s ease infinite;
+    color:white;
+}
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+h1{
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.video-container{
+    margin:20px 0;
+}
+
+.video-container video{
+    width:260px;
+    max-width:90%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+
+.video-container video:hover{
+    transform:scale(1.05);
+}
+
+button{
+    padding:12px 30px;
+    margin:12px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.guardian{
+    background:#2ecc71;
+    color:white;
+}
+
+.friend{
+    background:#e74c3c;
+    color:white;
+}
+
+#message{
+    margin-top:30px;
+    font-size:22px;
+    opacity:0;
+    transform:translateY(20px);
+    transition:all 0.8s ease;
+    max-width:600px;
+}
+
+.show{
+    opacity:1 !important;
+    transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<h1>How does it feel to have a great brother like me? 😎</h1>
+
+<div class="video-container">
+    <video src="photos/WhatsApp Video 2026-02-13 at 11.03.39 PM.mp4" autoplay muted loop playsinline></video>
+</div>
+
+<button class="guardian" onclick="showGuardian()">Feels Great</button>
+<button class="friend" onclick="showFriend()">Feel Proud</button>
+
+<div id="message"></div>
+
+<script>
+function showGuardian(){
+    alert("It's okay to blush 🥰");
+
+    const msg = document.getElementById("message");
+    msg.innerHTML = "I will always make sure both of you are happy whenever I’m around.";
+    msg.classList.add("show");
+}
+
+function showFriend(){
+    alert("It's okay to blush 🥰");
+
+    const msg = document.getElementById("message");
+    msg.innerHTML = "Having a brother like me is definitely something to be proud of 😎";
+    msg.classList.add("show");
+}
+</script>
+
+</body>
+</html>
